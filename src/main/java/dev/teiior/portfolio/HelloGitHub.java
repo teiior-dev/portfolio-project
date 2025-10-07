@@ -1,4 +1,4 @@
-package com.spring.teiior.portfolio;
+package dev.teiior.portfolio;
 
 public class HelloGitHub {
     public static void main(String[] args) {

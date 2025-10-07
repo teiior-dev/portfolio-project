@@ -1,4 +1,4 @@
-package com.spring.teiior.portfolio;
+package dev.teiior.portfolio;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

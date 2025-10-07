@@ -1,4 +1,4 @@
-package com.spring.teiior.portfolio;
+package dev.teiior.portfolio;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
